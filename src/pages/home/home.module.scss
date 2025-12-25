@@ -1,0 +1,41 @@
+body {
+  height: 100vh;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  background: #0a0a0a;
+  position: relative;
+  gap: 16px;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 20px,
+      rgba(26, 182, 169, 0.02) 20px,
+      rgba(26, 182, 169, 0.02) 21px
+    );
+    pointer-events: none;
+    z-index: 0;
+  }
+}
+
+@media (max-width: 1200px) {
+  .container {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 968px) {
+  .container {
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+  }
+}

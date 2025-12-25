@@ -1,0 +1,67 @@
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  &.small {
+    gap: 6px;
+    background: #0a0a0a;
+    border-radius: 6px;
+    padding: 4px;
+
+    .button {
+      width: 24px;
+      height: 24px;
+      font-size: 14px;
+      border-radius: 4px;
+    }
+
+    .value {
+      font-size: 13px;
+      min-width: 20px;
+    }
+  }
+
+  &.medium {
+    justify-content: center;
+
+    .button {
+      width: 28px;
+      height: 28px;
+      font-size: 16px;
+      border-radius: 6px;
+    }
+
+    .value {
+      font-size: 14px;
+      min-width: 24px;
+    }
+  }
+}
+
+.button {
+  background: #202020;
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease;
+
+  &:hover {
+    background: #2a2a2a;
+  }
+
+  &:active {
+    background: #1ab6a9;
+  }
+}
+
+.value {
+  color: #ffffff;
+  font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+}
