@@ -1,1 +1,1 @@
-# Powerful-UI-System-with-Sass-and-Yarn
+# Фронтенд для предмета "Фуллстак"
